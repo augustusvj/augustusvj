@@ -8,7 +8,7 @@
     text { font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace; }
     .title { fill: #58a6ff; font-size: 13px; font-weight: 700; }
     .label { fill: #f0f6fc; font-size: 9px; font-weight: 600; }
-    .tech { fill: #c9d1d9; font-size: 10px; font-weight: 600; }
+    .tech { fill: #c9d1d9; font-size: 9px; font-weight: 600; }
     .pill { fill: #111c2b; stroke: #28558a; stroke-width: 1; }
   </style>
   <rect x=".5" y=".5" width="759" height="95" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -17,28 +17,56 @@
   <rect x="18" y="49" width="40" height="21" rx="5" fill="#21262d"/>
   <text x="38" y="63.5" text-anchor="middle" class="label">main</text>
 
-  <rect class="pill" x="68" y="46" width="42" height="25" rx="5"/>
-  <text class="tech" x="89" y="62" text-anchor="middle">HTML</text>
-  <rect class="pill" x="115" y="46" width="38" height="25" rx="5"/>
-  <text class="tech" x="134" y="62" text-anchor="middle">CSS</text>
-  <rect class="pill" x="158" y="46" width="34" height="25" rx="5"/>
-  <text class="tech" x="175" y="62" text-anchor="middle">JS</text>
-  <rect class="pill" x="197" y="46" width="34" height="25" rx="5"/>
-  <text class="tech" x="214" y="62" text-anchor="middle">TS</text>
-  <rect class="pill" x="236" y="46" width="40" height="25" rx="5"/>
-  <text class="tech" x="256" y="62" text-anchor="middle">PHP</text>
+  <!-- HTML5 -->
+  <rect class="pill" x="68" y="46" width="61" height="25" rx="5"/>
+  <path d="M79 51h12l-1.1 14-5 1.5-5-1.5-.5-5h3l.2 2.7 2.3.7 2.3-.7.3-3.6h-8l-.2-2.6h8.4l.2-2.8h-9z" fill="#e44d26"/>
+  <text class="tech" x="111" y="62" text-anchor="middle">HTML</text>
 
-  <rect x="310" y="49" width="48" height="21" rx="5" fill="#21262d"/>
-  <text x="334" y="63.5" text-anchor="middle" class="label">tools</text>
+  <!-- CSS3 -->
+  <rect class="pill" x="134" y="46" width="56" height="25" rx="5"/>
+  <path d="M145 51h12l-1.1 14-5 1.5-5-1.5-.5-5h3l.2 2.7 2.3.7 2.3-.7.3-3.6h-8l-.2-2.6h8.4l.2-2.8h-9z" fill="#1572b6"/>
+  <text class="tech" x="174" y="62" text-anchor="middle">CSS</text>
 
-  <rect class="pill" x="366" y="46" width="38" height="25" rx="5"/>
-  <text class="tech" x="385" y="62" text-anchor="middle">Git</text>
-  <rect class="pill" x="409" y="46" width="54" height="25" rx="5"/>
-  <text class="tech" x="436" y="62" text-anchor="middle">GitHub</text>
-  <rect class="pill" x="468" y="46" width="54" height="25" rx="5"/>
-  <text class="tech" x="495" y="62" text-anchor="middle">VS Code</text>
+  <!-- JavaScript -->
+  <rect class="pill" x="195" y="46" width="57" height="25" rx="5"/>
+  <rect x="202" y="51" width="15" height="15" rx="1" fill="#f7df1e"/>
+  <text x="209.5" y="62.5" text-anchor="middle" font-size="8" font-weight="700" fill="#111">JS</text>
+  <text class="tech" x="234" y="62" text-anchor="middle">JavaScript</text>
+
+  <!-- TypeScript -->
+  <rect class="pill" x="257" y="46" width="55" height="25" rx="5"/>
+  <rect x="264" y="51" width="15" height="15" rx="1" fill="#3178c6"/>
+  <text x="271.5" y="62.5" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">TS</text>
+  <text class="tech" x="294" y="62" text-anchor="middle">TS</text>
+
+  <!-- PHP -->
+  <rect class="pill" x="317" y="46" width="54" height="25" rx="5"/>
+  <ellipse cx="332" cy="58.5" rx="10" ry="6.5" fill="#777bb4"/>
+  <text x="332" y="61" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">PHP</text>
+  <text class="tech" x="353" y="62" text-anchor="middle">PHP</text>
+
+  <rect x="390" y="49" width="48" height="21" rx="5" fill="#21262d"/>
+  <text x="414" y="63.5" text-anchor="middle" class="label">tools</text>
+
+  <!-- Git -->
+  <rect class="pill" x="446" y="46" width="65" height="25" rx="5"/>
+  <path d="M457 53l6-3 6 3v7l-6 3-6-3z" fill="#f05032"/>
+  <path d="M463 52v8m-3-5 3 2 3-2" fill="none" stroke="#fff" stroke-width="1"/>
+  <text class="tech" x="491" y="62" text-anchor="middle">Git</text>
+
+  <!-- GitHub -->
+  <rect class="pill" x="516" y="46" width="79" height="25" rx="5"/>
+  <circle cx="530" cy="58.5" r="8" fill="#f0f6fc"/>
+  <path d="M526 56l1-3 3 1 3-1 1 3v4l-2 2v-3h-4v3l-2-2z" fill="#0d1117"/>
+  <text class="tech" x="562" y="62" text-anchor="middle">GitHub</text>
+
+  <!-- VS Code -->
+  <rect class="pill" x="600" y="46" width="83" height="25" rx="5"/>
+  <path d="M609 55l4-3 5 3v7l-5 3-4-3 3-2v-3z" fill="#007acc"/>
+  <path d="M613 55l5-3v10l-5-3 3-2z" fill="#1f9cf0"/>
+  <text class="tech" x="653" y="62" text-anchor="middle">VS Code</text>
 
   <rect x="18" y="82" width="40" height="2" rx="1" fill="#58a6ff"/>
-  <rect x="310" y="82" width="48" height="2" rx="1" fill="#58a6ff"/>
-  <rect x="468" y="82" width="54" height="2" rx="1" fill="#58a6ff"/>
+  <rect x="390" y="82" width="48" height="2" rx="1" fill="#58a6ff"/>
+  <rect x="600" y="82" width="83" height="2" rx="1" fill="#58a6ff"/>
 </svg>
