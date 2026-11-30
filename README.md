@@ -15,34 +15,8 @@ I also work with Git and GitHub, and I’m always looking to learn new technolog
 ## /stack
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" valign="middle" style="border:0;">
-      <strong><code>main</code></strong>
-    </td>
-    <td align="center" valign="middle" style="border:0;">
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,php&theme=dark" alt="HTML, CSS, JavaScript, TypeScript and PHP" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" style="border:0;">
-      <hr />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" style="border:0;">
-      <strong><code>tools</code></strong>
-    </td>
-    <td align="center" valign="middle" style="border:0;">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code" />
-    </td>
-  </tr>
-</table>
-
+  <img src="./assets/stack-card.svg?v=1" width="100%" alt="Stack: HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
 </div>
-
-<br />
 
 <div align="center">
   <img src="./assets/blue-rain.svg?v=3" width="100%" alt="Blue falling code animation" />
