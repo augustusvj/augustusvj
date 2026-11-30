@@ -1,37 +1,29 @@
 <div align="center">
-  <img src="./assets/augustus-header.svg" width="100%" alt="Augustus — Desenvolvimento Web e Sistemas" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=650&height=35&lines=estudante+de+desenvolvimento+de+sistemas;desenvolvedor+web;explorando+o+front-end;html+%2F+css+%2F+javascript+%2F+typescript;transformando+ideias+em+projetos" alt="Texto animado" />
+  <img src="./assets/augustus-header.svg?v=3" width="100%" alt="Augustus — Software, Systems, Web" />
 </div>
 
 ---
 
-## Sobre mim
+## About me
 
-- 🎓 Cursando o **Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas** no **SENAI Blumenau/SC**
-- 💻 Desenvolvendo e explorando **projetos Web**
-- 🌱 Estudando e aprimorando meus conhecimentos em **Front-end**
-- 🎯 Tenho interesse em **HTML, CSS, JavaScript e TypeScript**
-- 📍 **Blumenau, Santa Catarina — Brasil**
-- ✉️ **E-mail:** augustus_jamunda@estudante.sesisenai.org.br
+I recently completed my Technical High School studies in Systems Development at SENAI Blumenau.
 
-## Tecnologias & ferramentas
+I enjoy building web projects and working with both frontend and backend development, mainly using HTML, CSS, JavaScript, TypeScript, and PHP.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Git, GitHub e VS Code" />
-</div>
+I also work with Git and GitHub, and I’m always looking to learn new technologies and improve my skills as a developer.
+
+## Technologies & tools
 
 <div align="center">
-  <img src="https://img.shields.io/badge/SENAI-Blumenau-58A6FF?style=flat-square&labelColor=161b22" alt="SENAI Blumenau" />
-  <img src="https://img.shields.io/badge/foco-Front--end-58A6FF?style=flat-square&labelColor=161b22" alt="Foco em Front-end" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/blue-rain.svg?v=2" width="100%" alt="Animação azul de chuva de código" />
+  <img src="./assets/blue-rain.svg?v=3" width="100%" alt="Blue falling code animation" />
 </div>
 
 <div align="center">
-  <sub>sempre aprendendo, construindo e evoluindo.</sub>
+  <sub>always learning, building, and improving.</sub>
 </div>
