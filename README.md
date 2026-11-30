@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/augustus-header.svg?v=3" width="100%" alt="Augustus — Software, Systems, Web" />
+  <img src="./assets/augustus-header.svg?v=4" width="100%" alt="Augustus — Software, Systems, Web" />
 </div>
 
 ---
@@ -14,7 +14,7 @@ I also work with Git and GitHub, and I’m always looking to learn new technolog
 
 
 <div align="center">
-  <img src="./assets/stack-card.svg?v=4" width="100%" alt="Stack: HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
+  <img src="./assets/stack-card.svg?v=5" width="100%" alt="Stack: HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
 </div>
 
 <div align="center">
