@@ -29,7 +29,7 @@
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=1000&height=100&lines=const+developer+%3D+%22Augustus%22%3B;function+build()%7B+return+ideas%3B+%7D;git+commit+-m+%22keep+learning%22;while+(learning)+%7B+improve()%3B+%7D;console.log(%22hello+world%22)%3B" alt="Animação de código digitado" />
+  <img src="./assets/blue-rain.svg?v=2" width="100%" alt="Animação azul de chuva de código" />
 </div>
 
 <div align="center">
