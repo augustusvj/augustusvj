@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="105" viewBox="0 0 1000 105" role="img" aria-label="Detalhe decorativo de linhas de código">
+<rect width="1000" height="105" rx="12" fill="#0d1117"/>
+<g fill="#58a6ff" font-family="monospace" font-size="12" opacity=".55">
+<text x="25" y="25">const developer = "Augustus";</text><text x="330" y="25">function build() { return ideas; }</text><text x="720" y="25">git commit -m "keep learning"</text>
+<text x="80" y="50"> &lt;html&gt; &lt;body&gt; ... &lt;/body&gt; &lt;/html&gt;</text><text x="490" y="50">npm run dev</text><text x="760" y="50">console.log("hello world")</text>
+<text x="25" y="78">while (learning) { improve(); }</text><text x="390" y="78">type SafeCode = true;</text><text x="710" y="78"># SENAI • Blumenau/SC</text>
+</g>
+<path d="M0 91H1000" stroke="#30363d"/><path d="M0 91H230" stroke="#58a6ff" stroke-width="2"><animate attributeName="x1" values="-230;1000" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1230" dur="7s" repeatCount="indefinite"/></path>
+</svg>
