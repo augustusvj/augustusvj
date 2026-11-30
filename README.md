@@ -12,10 +12,34 @@ I enjoy building web projects and working with both frontend and backend develop
 
 I also work with Git and GitHub, and I’m always looking to learn new technologies and improve my skills as a developer.
 
-## Technologies & tools
+## /stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
+
+<table>
+  <tr>
+    <td align="center" valign="middle" style="border:0;">
+      <strong><code>main</code></strong>
+    </td>
+    <td align="center" valign="middle" style="border:0;">
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,php&theme=dark" alt="HTML, CSS, JavaScript, TypeScript and PHP" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="border:0;">
+      <hr />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" style="border:0;">
+      <strong><code>tools</code></strong>
+    </td>
+    <td align="center" valign="middle" style="border:0;">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code" />
+    </td>
+  </tr>
+</table>
+
 </div>
 
 <br />
