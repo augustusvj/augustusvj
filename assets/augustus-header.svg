@@ -1,19 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
-<title id="title">Augustus</title><desc id="desc">Cabeçalho escuro com o nome Augustus em destaque e detalhes em azul.</desc>
+<title id="title">Augustus</title>
+<desc id="desc">Cabeçalho escuro com a frase software, systems, web acima do nome Augustus e detalhes animados em azul.</desc>
 <defs>
-  <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#58a6ff"><animate attributeName="stop-color" values="#58a6ff;#a5d6ff;#58a6ff" dur="5s" repeatCount="indefinite"/></stop>
-    <stop offset="50%" stop-color="#d2e8ff"><animate attributeName="stop-color" values="#d2e8ff;#58a6ff;#d2e8ff" dur="5s" repeatCount="indefinite"/></stop>
-    <stop offset="100%" stop-color="#388bfd"><animate attributeName="stop-color" values="#388bfd;#a5d6ff;#388bfd" dur="5s" repeatCount="indefinite"/></stop>
+  <linearGradient id="name-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#d2e8ff"><animate attributeName="stop-color" values="#d2e8ff;#58a6ff;#d2e8ff" dur="5s" repeatCount="indefinite"/></stop>
+    <stop offset="50%" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#a5d6ff;#ffffff" dur="5s" repeatCount="indefinite"/></stop>
+    <stop offset="100%" stop-color="#58a6ff"><animate attributeName="stop-color" values="#58a6ff;#d2e8ff;#58a6ff" dur="5s" repeatCount="indefinite"/></stop>
   </linearGradient>
-  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="blue-glow" x="-30%" y="-40%" width="160%" height="180%">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
 </defs>
 <rect width="1000" height="190" rx="16" fill="#0d1117"/>
-<path d="M0 150H1000" stroke="url(#line)" stroke-width="1"/>
-<circle cx="90" cy="50" r="2" fill="#58a6ff" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
-<circle cx="915" cy="42" r="2" fill="#58a6ff" opacity=".8"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
-<text x="500" y="93" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="58" font-weight="700" letter-spacing="3" fill="url(#g)" filter="url(#glow)">AUGUSTUS</text>
-<text x="500" y="128" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="4" fill="#8b949e">DESENVOLVIMENTO WEB • SISTEMAS</text>
-<path d="M365 164H635" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></path>
+<text x="500" y="35" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="3" fill="#9da7b3">software • systems • web</text>
+<path d="M85 47H915" stroke="#30363d" stroke-width="1.2"/>
+<path d="M805 47 C770 43 738 35 705 25 L724 17 M705 25 L727 31" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#blue-glow)">
+  <animate attributeName="stroke-opacity" values=".55;1;.55" dur="3.2s" repeatCount="indefinite"/>
+</path>
+<text x="500" y="108" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#name-gradient)" filter="url(#blue-glow)">Augustus</text>
+<text x="500" y="140" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#58a6ff">developer • SENAI Blumenau</text>
+<path d="M390 157H610" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round">
+  <animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/>
+</path>
 </svg>
