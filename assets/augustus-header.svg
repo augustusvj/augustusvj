@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
 <title id="title">Augustus</title>
-<desc id="desc">Cabeçalho escuro com a frase software, systems, web acima do nome Augustus e detalhes animados em azul.</desc>
+<desc id="desc">Cabeçalho escuro com a frase software, systems, web acima do nome Augustus.</desc>
 <defs>
   <linearGradient id="name-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#d2e8ff"><animate attributeName="stop-color" values="#d2e8ff;#58a6ff;#d2e8ff" dur="5s" repeatCount="indefinite"/></stop>
@@ -15,11 +15,8 @@
 <rect width="1000" height="190" rx="16" fill="#0d1117"/>
 <text x="500" y="35" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="3" fill="#9da7b3">software • systems • web</text>
 <path d="M85 47H915" stroke="#30363d" stroke-width="1.2"/>
-<path d="M805 47 C770 43 738 35 705 25 L724 17 M705 25 L727 31" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#blue-glow)">
-  <animate attributeName="stroke-opacity" values=".55;1;.55" dur="3.2s" repeatCount="indefinite"/>
-</path>
 <text x="500" y="108" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#name-gradient)" filter="url(#blue-glow)">Augustus</text>
-<text x="500" y="140" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#58a6ff">developer • SENAI Blumenau</text>
+<text x="500" y="140" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#58a6ff">developer • web development</text>
 <path d="M390 157H610" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round">
   <animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/>
 </path>
