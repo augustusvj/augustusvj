@@ -14,7 +14,8 @@ I also work with Git and GitHub, and I’m always looking to learn new technolog
 
 
 <div align="center">
-  <img src="./assets/stack-card.svg?v=2" width="100%" alt="Stack: HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
+  <sub>./stack</sub><br />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
 </div>
 
 <div align="center">
