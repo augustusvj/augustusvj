@@ -1,9 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="105" viewBox="0 0 1000 105" role="img" aria-label="Detalhe decorativo de linhas de código">
-<rect width="1000" height="105" rx="12" fill="#0d1117"/>
-<g fill="#58a6ff" font-family="monospace" font-size="12" opacity=".55">
-<text x="25" y="25">const developer = "Augustus";</text><text x="330" y="25">function build() { return ideas; }</text><text x="720" y="25">git commit -m "keep learning"</text>
-<text x="80" y="50"> &lt;html&gt; &lt;body&gt; ... &lt;/body&gt; &lt;/html&gt;</text><text x="490" y="50">npm run dev</text><text x="760" y="50">console.log("hello world")</text>
-<text x="25" y="78">while (learning) { improve(); }</text><text x="390" y="78">type SafeCode = true;</text><text x="710" y="78"># SENAI • Blumenau/SC</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-labelledby="title desc">
+<title id="title">Terminal azul animado</title>
+<desc id="desc">Comandos e caracteres de terminal em azul sobre fundo escuro, com movimento vertical sutil, brilho e uma linha de varredura azul.</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a5d6ff"/><stop offset="1" stop-color="#388bfd"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" x2="1">
+    <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#58a6ff"/>
+    <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1000" height="110" rx="8" fill="#0b0f16"/>
+<g font-family="JetBrains Mono,Consolas,monospace" font-size="12" font-weight="600" fill="url(#blue)" filter="url(#glow)">
+  <g opacity=".72"><text x="18" y="24">01010110</text><text x="18" y="43">0x2F</text><text x="18" y="62">10100101</text><text x="18" y="82">exec()</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6s" repeatCount="indefinite"/></g>
+  <g opacity=".82"><text x="185" y="16">pipe()</text><text x="185" y="35">exec()</text><text x="185" y="77">while(1)</text><text x="185" y="96">root</text><animateTransform attributeName="transform" type="translate" values="0 -3;0 3;0 -3" dur="5.2s" repeatCount="indefinite"/></g>
+  <g opacity=".62"><text x="350" y="24">NULL</text><text x="350" y="43">malloc()</text><text x="350" y="62">free()</text><text x="350" y="81">0x13</text><text x="350" y="100">0xFF</text><animate attributeName="opacity" values=".25;.8;.4;.9;.25" dur="3.8s" repeatCount="indefinite"/></g>
+  <g opacity=".8"><text x="510" y="20">101101</text><text x="510" y="39">socket()</text><text x="510" y="58">connect() uid=0</text><text x="510" y="77">eth0</text><text x="510" y="96">grep</text><animateTransform attributeName="transform" type="translate" values="0 2;0 -3;0 2" dur="7s" repeatCount="indefinite"/></g>
+  <g opacity=".68"><text x="690" y="25">hashcat</text><text x="690" y="44">0x0E</text><text x="690" y="63">sha256</text><text x="690" y="82">bash</text><text x="690" y="101">open</text><animate attributeName="opacity" values=".7;.25;.85;.7" dur="4.6s" repeatCount="indefinite"/></g>
+  <g opacity=".84"><text x="850" y="16">010110</text><text x="850" y="35">map</text><text x="850" y="54">101111</text><text x="850" y="73">-sV</text><text x="850" y="92">443/tcp</text><animateTransform attributeName="transform" type="translate" values="0 -2;0 4;0 -2" dur="5.7s" repeatCount="indefinite"/></g>
 </g>
-<path d="M0 91H1000" stroke="#30363d"/><path d="M0 91H230" stroke="#58a6ff" stroke-width="2"><animate attributeName="x1" values="-230;1000" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1230" dur="7s" repeatCount="indefinite"/></path>
+<g fill="#79c0ff" font-family="monospace" font-size="10" opacity=".38">
+  <text x="95" y="101">sudo</text><text x="270" y="58">printf()</text><text x="455" y="12">passwd</text><text x="760" y="12">010110</text><text x="930" y="104">1010</text>
+</g>
+<path d="M15 92H985" stroke="#263548" stroke-width="1"/>
+<rect x="-220" y="90" width="220" height="3" rx="1.5" fill="url(#scan)" filter="url(#glow)">
+  <animate attributeName="x" values="-220;1000" dur="5.5s" repeatCount="indefinite"/>
+</rect>
+<rect x="15" y="90" width="970" height="1" fill="#1d2b3d"/>
 </svg>
