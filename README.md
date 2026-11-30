@@ -4,7 +4,6 @@
 
 ---
 
-## About me
 
 I recently completed my Technical High School studies in Systems Development at SENAI Blumenau.
 
