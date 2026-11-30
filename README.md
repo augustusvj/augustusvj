@@ -8,12 +8,12 @@
 
 ## Sobre mim
 
-- 🎓 Cursando o **Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas** no **SENAI Blumenau/SC**
-- 💻 Desenvolvendo e explorando **projetos Web**
-- 🌱 Estudando e aprimorando meus conhecimentos em **Front-end**
-- 🎯 Tenho interesse em **HTML, CSS, JavaScript e TypeScript**
-- 📍 **Blumenau, Santa Catarina — Brasil**
-- ✉️ **E-mail:** augustus_jamunda@estudante.sesisenai.org.br
+-  Cursando o **Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas** no **SENAI Blumenau/SC**
+-  Desenvolvendo e explorando **projetos Web**
+-  Estudando e aprimorando meus conhecimentos em **Front-end**
+-  Tenho interesse em **HTML, CSS, JavaScript e TypeScript**
+-  **Blumenau, Santa Catarina — Brasil**
+-  **E-mail:** augustus_jamunda@estudante.sesisenai.org.br
 
 ## Tecnologias & ferramentas
 
