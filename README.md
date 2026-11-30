@@ -12,7 +12,6 @@ I enjoy building web projects and working with both frontend and backend develop
 
 I also work with Git and GitHub, and I’m always looking to learn new technologies and improve my skills as a developer.
 
-## /stack
 
 <div align="center">
   <img src="./assets/stack-card.svg?v=1" width="100%" alt="Stack: HTML, CSS, JavaScript, TypeScript, PHP, Git, GitHub and VS Code" />
